@@ -27,23 +27,22 @@ header div{max-width:760px;margin:auto;padding:0 16px;display:flex;align-items:c
 header .logo{width:104px;display:block;color:var(--ink)}nav{display:flex;gap:clamp(14px,3vw,30px)}
 nav a{color:var(--ink);text-decoration:none;font:700 16px/1 Grandstander,cursive;padding:17px 0 11px;border-bottom:4px solid transparent;white-space:nowrap}
 nav a:hover{border-color:var(--y)}nav a[aria-current]{border-color:var(--r)}
-@media(max-width:560px){header a.lk{display:none}nav{width:100%;justify-content:space-between}}
-.hero{position:relative;display:grid;place-items:center;overflow:hidden;min-height:480px}
-.knit{position:absolute;inset:0;display:grid;grid-template-rows:repeat(6,80px)}.knit i{background-size:40px 26.667px;background-image:var(--st);background-position:50% 0}
-.tag{position:relative;width:min(520px,86vw);background:#fff;color:var(--k);padding:clamp(30px,4vw,42px) clamp(24px,5vw,56px);text-align:center;border-radius:6px;box-shadow:0 3px 0 #d9ccd8,0 18px 30px #20081866}
+@media(max-width:560px){header div{gap:12px}header .logo{width:76px}nav{gap:14px}nav a{font-size:15px}}
+.hero{position:relative;display:grid;place-items:center;overflow:hidden;min-height:420px}
+.knit{position:absolute;inset:0;display:grid;grid-template-rows:repeat(6,70px)}.knit i{background-size:35px 23.333px;background-image:var(--st);background-position:50% 0}
+.tag{position:relative;width:min(560px,86vw);background:#fff;color:var(--k);padding:44px clamp(24px,4vw,48px);text-align:center;border-radius:6px;box-shadow:0 3px 0 #d9ccd8,0 18px 30px #20081866}
 .tag::before{content:"";position:absolute;inset:10px;border:3px dashed var(--r);border-radius:4px;pointer-events:none}
-.tag svg{width:100%;display:block}.tag h1{margin:0 0 22px}.tag p{margin:0 auto 22px;font-size:clamp(17px,2.2vw,20px);line-height:1.45;max-width:30ch;font-weight:600}
+.tag h1{margin:0 0 18px;font-size:clamp(31px,4vw,42px)}.tag p{margin:0 auto 22px;font-size:clamp(17px,2.2vw,20px);line-height:1.45;max-width:30ch;font-weight:600}
 .hook{position:absolute;width:min(1080px,190vw);left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);filter:drop-shadow(0 12px 8px #20081877)}
 </style>
-<header><div><a class="lk" href="#odette"><svg class="logo" viewBox="165 122 695 245" role="img" aria-label="Accueil Odette Croch'ette"><use href="#lg" x="165" y="122" width="695" height="245"/></svg></a><nav aria-label="Navigation principale"><a href="#odette" aria-current="page">Odette Croch'ette</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav></div></header>
+<header><div><a class="lk" href="#odette"><svg class="logo" viewBox="165 122 695 245" role="img" aria-label="Accueil Odette Croch'ette"><use href="#lg" x="165" y="122" width="695" height="245"/></svg></a><nav aria-label="Navigation principale"><a href="#odette" aria-current="page">Accueil</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav></div></header>
 
 <main>
 <div id="v-odette">
 <section class="hero">
 <div class="knit" aria-hidden="true"><i style="background-color:var(--r)"></i><i style="background-color:var(--o)"></i><i style="background-color:var(--y)"></i><i style="background-color:var(--g)"></i><i style="background-color:var(--t)"></i><i style="background-color:var(--v)"></i></div>
 <svg class="hook" viewBox="0 0 760 40" aria-hidden="true"><defs><linearGradient id="hk" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#f3dcea"/><stop offset="1" stop-color="#b98fae"/></linearGradient></defs><path fill="url(#hk)" d="M14 10H742C754 10 758 18 756 24C753 32 742 33 737 27C734 22 728 20 722 22L700 30H14C0 30 0 10 14 10Z"/></svg>
-<div class="tag"><h1><svg class="logo" viewBox="165 122 695 245" role="img" aria-label="Odette Croch'ette"><use href="#lg" x="165" y="122" width="695" height="245"/></svg></h1>
-<p style="font:700 clamp(23px,3vw,29px)/1.15 Grandstander,cursive;margin-bottom:12px;text-wrap:balance">Bienvenue dans mon esprit coloré</p><p>Sacs et accessoires en crochet, faits main avec des fils recyclés.</p><a class="btn" href="#realisations">Voir les réalisations</a></div>
+<div class="tag"><h1>Bienvenue dans mon esprit coloré</h1><p>Sacs et accessoires en crochet, faits main avec des fils recyclés.</p><a class="btn" href="#realisations">Voir les réalisations</a></div>
 </section>
 
 <style>
@@ -150,7 +149,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li a{display:inline-block;pa
 </style>
 <div class="rain" aria-hidden="true"></div>
 <footer class="band"><div class="in"><div><svg class="logo" viewBox="165 122 695 245" role="img" aria-label="Odette Croch'ette"><use href="#lg" x="165" y="122" width="695" height="245"/></svg><p>Crochet fait main en Haute-Loire</p></div>
-<div><h3>Le site</h3><ul><li><a href="#odette">Odette Croch'ette</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h3>Le site</h3><ul><li><a href="#odette">Accueil</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></div>
 <div><h3>Me suivre, m'écrire</h3><ul><li><a href="https://www.instagram.com/odette.crochette/">Instagram</a></li><li><a href="https://www.tiktok.com/@odette_crochette">TikTok</a></li><li><a href="mailto:odette.crochette@gmail.com">odette.crochette@gmail.com</a></li></ul></div></div></footer>
 
 <script>{
